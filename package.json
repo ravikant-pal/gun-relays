@@ -1,0 +1,27 @@
+{
+  "name": "gun-relays",
+  "version": "1.0.0",
+  "description": "Gun.js relay server for airchat",
+  "main": "gun-relay-server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node gun-relay-server.js",
+    "dev": "node gun-relay-server.js"
+  },
+  "keywords": [
+    "gun",
+    "relay",
+    "p2p",
+    "chat"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "gun": "^0.2020.1240",
+    "express": "^4.21.2",
+    "cors": "^2.8.5"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
